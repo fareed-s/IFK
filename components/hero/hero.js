@@ -48,7 +48,8 @@ const Hero = (props) => {
                 <div data-swiper-parallax="500" className="slide-btns">
                   <Link
                     onClick={ClickHandler}
-                    href="/about"
+                    href="#"
+                    // href="/about"
                     className="theme-btn"
                   >
                     About Us
@@ -102,7 +103,8 @@ const Hero = (props) => {
                 <div data-swiper-parallax="500" className="slide-btns">
                   <Link
                     onClick={ClickHandler}
-                    href="/about"
+                    href="#"
+                    // href="/about"
                     className="theme-btn"
                   >
                     About Us

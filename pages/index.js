@@ -13,7 +13,7 @@ import FunFact from "../components/FunFact/FunFact";
 // import ProcessSection from "../components/ProcessSection/ProcessSection";
 // import InstagamSection from "../components/InstagamSection/InstagamSection";
 // import BlogSection from "../components/BlogSection/BlogSection";
-// import Footer from "../components/footer/Footer";
+import Footer from "../components/footer/Footer";
 // import Scrollbar from "../components/scrollbar/scrollbar";
 import Logo from "/public/images/logo-2.svg";
 
@@ -34,8 +34,9 @@ const HomePage = () => {
       <ProcessSection />
       <InstagamSection hclass={"instagam-section section-padding pb-0"} />
       <BlogSection tClass={"blog-section section-padding"} />
-      <Footer />
       <Scrollbar /> */}
+            <Footer />
+
     </Fragment>
   );
 };

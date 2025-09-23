@@ -88,7 +88,7 @@ const DonatePage = () => {
               <form onSubmit={handleSubmit}>
                 {/* Donation Amount */}
                 <div className="donations-amount">
-                  <h2>Your Donation</h2>
+                  <h2>Your Donation :</h2>
                   <input
                     type="text"
                     className="form-control"
@@ -205,12 +205,16 @@ const DonatePage = () => {
                                 <input
                                   id="jazzcash"
                                   type="radio"
-                                  checked={formData.paymentMethod === "jazzcash"}
+                                  checked={
+                                    formData.paymentMethod === "jazzcash"
+                                  }
                                   name="payment"
                                   value="jazzcash"
                                   onChange={handlePaymentMethodChange}
                                 />
-                                <label htmlFor="jazzcash">JazzCash / Easypaisa</label>
+                                <label htmlFor="jazzcash">
+                                  JazzCash / Easypaisa
+                                </label>
                               </li>
                               <li>
                                 <input
@@ -221,7 +225,9 @@ const DonatePage = () => {
                                   value="offline"
                                   onChange={handlePaymentMethodChange}
                                 />
-                                <label htmlFor="offline">Offline Donation</label>
+                                <label htmlFor="offline">
+                                  Offline Donation
+                                </label>
                               </li>
                             </ul>
                           </div>
@@ -326,15 +332,18 @@ const DonatePage = () => {
                           {formData.paymentMethod === "offline" && (
                             <div className="offline-donation mt-4">
                               <h4>Offline Donation (Bank / Mobile Account)</h4>
-                              <div className="bg-light p-3 rounded border">
+                              <div className="bg-white p-3 rounded border">
                                 <p>
-                                  <b>Bank:</b> Meezan Bank <br />
-                                  <b>Account Title:</b> Ittehad Foundation(IFK) <br />
-                                  <b>Account No:</b> 1234-567890-1234
+                                  <b>Bank:</b > Meezan Bank <br />
+                                  <b>Account Title:</b> Ittehad Foundation{" "}
+                                  <br />
+                                  <b>Account No:</b> 10010106316255
+                                  <br />
+                                  <b>IBAN No:</b> PK31MEZN0010010106316255
                                 </p>
                                 <p>
                                   Or send via JazzCash/Easypaisa:{" "}
-                                  <b>0300 4477202</b>
+                                  <b>0308 0720190</b>
                                 </p>
                                 {/* <small className="text-muted">
                                   After payment, please WhatsApp slip to

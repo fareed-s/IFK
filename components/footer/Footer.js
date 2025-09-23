@@ -68,7 +68,7 @@ const Footer = (props) => {
                       fontSize: "24px",
                     }}
                   >
-                    Ittehad Foundation Kasur (IFK)
+                    Ittehad Foundation Kasur 
                   </h3>
                 </div>
                 <p>
@@ -99,7 +99,8 @@ const Footer = (props) => {
                     <li key={Sitem}>
                       <Link
                         onClick={ClickHandler}
-                        href={"/service-single/[slug]"}
+                        href={"#"}
+                        // href={"/service-single/[slug]"}
                         as={`/service-single/${service.slug}`}
                       >
                         {service.title}

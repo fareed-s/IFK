@@ -9827,7 +9827,7 @@ img {
 .partners-section-s2 .partners-slider-s2 ul li {
   display: flex;
   align-items: center;
-  height: 150px;
+  height: 100px;
   text-align: center;
   justify-content: center;
 }
@@ -16851,6 +16851,64 @@ img {
 .error-404-section .error-message p {
   margin-bottom: 1.8em;
 } /*# sourceMappingURL=style.css.map */
-  .fontp{
-    font-size: 26px;
+.fontp {
+  font-size: 30px;
+}
+.partner-logo {
+  max-width: 100px; /* jitna chhota chahiye set kar lo */
+  max-height: 80px;
+  /* object-fit: contain; */
+  margin: 2 auto;
+  display: block;
+}
+.slider-logo {
+  margin: auto;
+  overflow: hidden;
+  position: relative;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.fixed-slide {
+  width: 100px;
+  height: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  background: #fff;
+  z-index: 2;
+}
+
+.slide-track-logo {
+  display: flex;
+  width: max-content;
+  animation: scroll 60s linear infinite; /* react-slick case me component me inline style se disable kia gaya */
+}
+
+.slide-logo {
+  width: 170px;
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.slide-logo img {
+  width: 170px;
+  height: 82px;
+  object-fit: contain;
+}
+
+@media only screen and (max-width: 1599.98px) {
+  .scroll-down {
+    display: none;
   }
+}

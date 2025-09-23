@@ -19,7 +19,7 @@ function MyApp({ Component, pageProps }) {
   return (
     <div>
       <Head>
-        <title>IFK – Ittehad Foundation Kasur</title>
+        <title> Ittehad Foundation Kasur</title>
       </Head>
       <Provider store={store}>
         <PersistGate loading={null} persistor={persistor}>

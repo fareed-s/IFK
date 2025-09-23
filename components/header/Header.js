@@ -94,11 +94,11 @@ const Header = (props) => {
                         volunteer
                       </Link>
                       <ul className="sub-menu">
-                        <li>
+                        {/* <li>
                           <Link onClick={ClickHandler} href="/volunteer-1">
                             volunteer
                           </Link>
-                        </li>
+                        </li> */}
                         {/* <li>
                               <Link onClick={ClickHandler} href="/volunteer-2">
                                 volunteer S2
@@ -126,7 +126,8 @@ const Header = (props) => {
                       </Link>
                       <ul className="sub-menu">
                         <li>
-                          <Link onClick={ClickHandler} href="/about">
+                          {/* <Link onClick={ClickHandler} href="/about"> */}
+                          <Link onClick={ClickHandler} href="#">
                             About
                           </Link>
                         </li>
@@ -141,14 +142,16 @@ const Header = (props) => {
                           </Link>
                           <ul className="sub-menu">
                             <li>
-                              <Link onClick={ClickHandler} href="/event">
+                              <Link onClick={ClickHandler} href="#">
+                                {/* <Link onClick={ClickHandler} href="/event"> */}
                                 event
                               </Link>
                             </li>
                             <li>
                               <Link
                                 onClick={ClickHandler}
-                                href="/event-single/Custom-Fabrication"
+                                href="#"
+                                // href="/event-single/Custom-Fabrication"
                               >
                                 event Single
                               </Link>
@@ -189,14 +192,16 @@ const Header = (props) => {
                       </Link>
                       <ul className="sub-menu">
                         <li>
-                          <Link onClick={ClickHandler} href="/service">
+                          <Link onClick={ClickHandler} href="#">
+                          {/* <Link onClick={ClickHandler} href="/service"> */}
                             services
                           </Link>
                         </li>
                         <li>
                           <Link
                             onClick={ClickHandler}
-                            href="/service-single/Fund-Raised-&-Donation"
+                            href="#"
+                            // href="/service-single/Fund-Raised-&-Donation"
                           >
                             services Single
                           </Link>
@@ -204,7 +209,8 @@ const Header = (props) => {
                       </ul>
                     </li>
                     <li className="menu-item-has-children">
-                      <Link onClick={ClickHandler} href="/project">
+                      <Link onClick={ClickHandler} href="#">
+                      {/* <Link onClick={ClickHandler} href="/project"> */}
                         Portfolio
                       </Link>
                       {/* <ul className="sub-menu">
@@ -240,11 +246,11 @@ const Header = (props) => {
                                                 </li>
                                             </ul>
                                         </li> */}
-                    <li>
+                    {/* <li>
                       <Link onClick={ClickHandler} href="/contact">
                         contact
                       </Link>
-                    </li>
+                    </li> */}
                   </ul>
                 </div>
               </div>
